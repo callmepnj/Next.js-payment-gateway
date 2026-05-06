@@ -134,10 +134,4 @@ needed by the payment form itself.
 - The mock gateway is intentionally simple and does not model real payment rails,
   fraud checks, or issuer callbacks.
 
-## Improvements with more time
 
-- Add automated unit tests for card detection, validation, and storage parsing.
-- Add Playwright coverage for retries, timeout handling, and history updates.
-- Add transaction filtering and search in history.
-- Add more card brands and richer visual card branding.
-- Add analytics hooks for success rate, timeout rate, and retry drop-off.
